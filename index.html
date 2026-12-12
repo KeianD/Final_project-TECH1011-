@@ -4,11 +4,110 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>basics of websites</title>
+    <link rel="stylesheet" href="styles/style(index).css">
 </head>
 <body>
-    <h1>a summary of the basics of websites</h1>
-        <p>the best way to describe a website is that it's like a body,
-             each of the types of code represent very important parts of the body that make it function. let's start with the bones of websites, 
-             HTML. HTML is the base of every website just like our skeleton, without it, the website has no proper structure. <p>
+    <h1>A Summary of the Basics of Websites</h1>
+        <p>The best way to describe a website is that it's like a body,
+             each of the types of code represent very important parts of the body that make it function. Let's start with the bones of websites, 
+             HyperText Markup Language. HyperText Markup Language, or HTML, is the base of every website just like our skeleton, without it, the website has no proper structure.<p>
+            <div id="tips">
+        <h3>small tip</h3>
+        <p>You can actually see the HTML of any website by pressing <strong>CTRL + U</strong> or by inspecting the page via right click.</p>
+        </div>
+
+        <p>now let's get into the kind of code you'll be seeing with HTML. In html each code is surrounded in &lt &gt,
+             these create tags where depending on the word/letter(s) will run a code. 
+             Said code is applied to whatever is after &lt &gt, what is important to remember is that each tag also ends with &lt/&gt.
+             This creates what is called a <strong>Element</strong>. 
+             </p>
+
+             <div id="tips">
+        <h2>important to know</h2>
+        <p> Something to note for any code language, they are VERY case sensitive so bugs and logic errors
+             can be caused from forgetting to capitilize a single letter in the code</p>
+        </div>
+
+        <div id="basictags">
+        <h3 class="tag">&lthead&gt</h3>
+
+        <p> This element is used to contain the meta data for the website. Not much to say other than what's usually contained in the element</p>
+
+        <h3 lass="tag">&lttitle&gt</h3>
+
+        <p>This element is what gives the document a title which can be seen on the tab. This element usually resides within the <b>&lthead&gt</b> element</p>
+
+        <h3 class="tag">&ltbody&gt</h3>
+
+        <p>This is where nearly every other element resides. Every information you want to display on your website resides within this element</p>
+
+        <h3 class="tag">&ltp&gt</h3>
+
+        <p>The paragraph element, this where most of your text will reside in, in fact this sentence is in a &ltp&gt element </p>
+
+        <h3 class="tag">&ltspan&gt</h3>
+
+        <p>This element doesn't seem to do much, but it's to be used within an element to group a portion of the text to be styled with css or given specific code with javascript.</p>
+
+        <h3 class="tag">&ltb&gt + &lti&gt</h3>
+
+        <p> These two elements are also used within an element to group text. These elements are used <b>Bold</b> and to <i>Italicize</i> text</p>
+
+        <h3 class="tag">&lth1-6&gt</h3>
+
+        <p>The header element, this tag comes in multiple forms from &lth1&gt to &lth6&gt.
+             &lth1&gt is the biggest header, while &lth6&gt is the smallest header. Here are what the header sizes look from h1 to h6:</p>
+        <h1>h1</h1>
+        <h2>h2</h2>
+        <h3>h3</h3>
+        <h4>h4</h4>
+        <h5>h5</h5>
+        <h6>h6</h6>
+
+        <h3 class="tag">&ltdiv&gt</h3>
+
+        <p>This element isn't visually shown but it's one of the most important elements. 
+            This element is mainly used to group other elements together for CSS and JavaScript</p>
+
+        <h3 class="tag">&ltimg&gt</h3>
+
+        <p>This element is a pretty complicated one compared to the others. This tag simply adds an image to your website but
+             implementing the image into the document is where we have to get into <b>attributes.</b></p>
+
+             <div id="attributes">
+             <p>&ltimg <b>title</b>="not my real dog just a placeholder" <b>src</b>="./img/dogplaceholder.jpg" <b>alt</b>="Dog placeholder" <b>width</b>="600" <b>height</b>="400"&gt &lt/img&gt</p>
+             
+             <p> attributes are addition information that modify the tag and whatever is within the element,
+                 most change the appearance while attributes like "id=""" and "class = """ are used mainly for CSS and JavaScript.
+                 In the case of the &ltimg&gt tag, the src attribute is what displays the image. In order to display an image, 
+                 you must first download an image and then within the src attribute, you must reference the image by what name you've set it as.
+                If you put the img in say a folder called "img" then you must format it like this:
+                <br> src="img/placeholder.jpg</p>
+                 <div id="tips">
+             <h3>small tip</h3>
+            <p>If you are making a website, make sure it is all within one folder. 
+                That way you can name your documents and folders the same name across different folders without accidentally linking a different one.</p>
+            </div>
+        <h3 class="tag">&lthr&gt</h3>
+
+        <p>This element simply puts a horizontal line accross the website. This element also requires heavy attribute usage, mainly "width=" and "size="</p>
+
+        <h3 class="tag">&lta&gt</h3>
+        <p>This element is how you implement links into your website, the attribute "href=" is basically required in order to do so. 
+            The attribute "target=" is also pretty signifcant, target let's you decide if you wnat the link to replace the current tab with the website it leads to or make a new  tab for the website.
+        "target="_blank"" creates a new tab and "target="_self"" is the default and changes the current tab to which ever website is attached</p>
+            </div>
+        </div>
+
+        <div id="tables">
+            <h2>tables</h2>
+          <p>&lttable&gt<p>
+        </div>
+
+        <div id="inputs">
+            <h2>input types</h2>
+          <p>&ltinput&gt<p>
+        </div>
+        <script src="scripts/script.js"></script>
 </body>
 </html>
