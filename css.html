@@ -3,9 +3,33 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+    <title>Basics of Websites, CSS</title>
+    <nav  style ="background-color: rgb(45, 126, 189); padding: 20px;"align="center">
+        <a id="navlinks" style="margin: 20vw;color: white;" href="./index.html">HTML</a>
+        <a id ="navlinks" style="margin: 20vw; color: white;" href="./java.html">java</a>
+    </nav>
+    <style></style>
 </head>
 <body>
+    <h1>A Summary of the Basics of Websites, CSS</h1>
+    <p>If HTML is the skeleton of the website, then CSS is the flesh and skin of the website. CSS, or Cascading Style Sheet is what gives websites
+        their designs. Without it, website would look like this:</p>
+    <img src="">
+    <h3>How do you implement CSS?</h3>
+    <p>There are 3 ways to implement CSS into your website. These 3 ways are Inline, Internal, and External</p>
+    <ul>
+        <li><b>Inline</b> - CSS is applied within a single element using the attribute <b>style=""</b></li>
+        <li><b>Internal</b> - CSS is applied by using the <b>&ltstyle&gt</b><b>&lt/style&gt</b> 
+            element within the <b>&lthead&gt</b><b>&lt/head&gt</b>.Unlike inline, this can apply to the entire page</li>
+        <li><b>External</b> - CSS is applied by linking a seperate .css file using the <b>&ltlink&gt</b> element. This method of 
+        implementation can apply to multiple html files</li>
+    </ul>
+    <div id="tips">
+        <h3>small tip</h3>
+        <p>Browsers will prioritize Inline first and Internal or Exteranl last depending on which one is comes first in the <b>&lthead&gt</b><b>&lt/head&gt</b> element</p>
+    </div>
+
     
 </body>
 </html>
