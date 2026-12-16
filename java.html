@@ -1,17 +1,130 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>basics of websites, JavaScript</title>
     <link rel="stylesheet" href="css/style.css">
-    <nav  style ="background-color: rgb(45, 126, 189); padding: 2px;"align="center">
-         <h2 style="color: white;">Navigation</h2>
+    <nav style="background-color: rgb(45, 126, 189); padding: 2px;" align="center">
+        <h2 style="color: white;">Navigation</h2>
         <a id="navlinks" style="margin: 20vw;color: white; font-size: 20px;" href="./index.html">HTML</a>
-        <a id ="navlinks" style="margin: 20vw; color: white; font-size: 20px;" href="./css.html">CSS</a>
+        <a id="navlinks" style="margin: 20vw; color: white; font-size: 20px;" href="./css.html">CSS</a>
     </nav>
 </head>
+
 <body>
-    
+    <div id="introJava">
+        <h1 class="title">A Summary of the Basics of Websites, JavaScript</h1>
+        <p>Now with the skeleton and body are established, now the website needs it's organs.
+            Javascript helps give the website functionality and interactivity, it can even edit the html and css of the
+            webpage if you choose.</p>
+
+        <p>Just like CSS, Javascript has 3 ways of implementation: <b>Inline</b>, <b>Internal</b>, and <b>External</b>.
+            The only difference between CSS and JavaScript is that for internal, Javascript is implemented into a
+            <b>&ltscript&gt</b> <b>&lt/script&gt</b> element and for external, it is implemented into a js file.
+        </p>
+
+        <div class="tips">
+            <h2>Reminder</h2>
+            <p>Like the HTML and CSS, JavaScript is VERY case sensitive so make sure you're capitalizing and checking
+                that you're IDs.
+                You'll likely run into bugs because of this.
+            </p>
+        </div>
+    </div>
+
+    <div id="DOM">
+        <p id="javaexample1">Don't mind me</p>
+
+        <h2>DOM</h2>
+        <p>JavaScript uses DOM(Document Object Model) to read and manipulate the website. A common way to trigger this
+            is by
+            attaching you're javascript to a button. As you may remember, the standard button element doesn't do
+            anything unless you give it
+            a JavaScript. Do you see the little text that says "don't mind me"? Press the button below that has been
+            given a function</p>
+
+        <button type="button" onclick="Javaexample1()">click me</button><br><br>
+
+        <img src="imgs/javabutton1.png">
+        <img src="imgs/javabutton1-function.png">
+        <p>As you can see, the button has what's called a function. Inside that function is the code
+            <b>document.getElementById("").innerHTML</b> which
+            will change the contents of the element witht he matching id in the brackets. Without <b>.innerHTML</b>,
+            the code just selects the element with the matching id and doesn't really do anything.</p>
+
+        <p><b>But what about classes?</b> Then you would use <b>document.getElementsByClassName("")</b>. However unlike
+            getElementById(),
+            this will not apply the changes. Why is that?</p>
+
+        <p><b>document.getElementsByClassName("")</b> selects all matching classes as an array. We'll get into arrays in
+            more depth later but
+            for now an array is a collection of values. If you want to select n order to select the collection,
+            you will need a <b>for()</b> loop(also wil get in more depth later)
+        </p>
+
+        <div class="tips">
+            <h2>Important tip</h2>
+            <p>The length of the array <b>ALWAYS</b> starts at position 0, so an array of 5 values follow positions:
+                0,1,2,3,4.
+            </p>
+        </div>
+
+        <div>
+            <h3>example</h3>
+            <div class="heading">
+                <p>Lorem ipsum:</p>
+            </div>
+            <div class="heading">
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
+            </div>
+            <div class="paragraph">
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
+            </div>
+            <div class="paragraph">
+                <p>Ut enim ad minim veniam, quis nostrud exercitation ullamco</p>
+            </div>
+            <button type="button" onclick="Javaexample2()">click me</button>
+        </div> <br>
+        <img src="imgs/ElementsByClass.png">
+        <img src="imgs/ElementsByClass-function.png" width="800px">
+        <p>Similarly, <b>getElementsByTagName()</b> also acts the same but with element names.</p>
+    </div>
+
+    <div id="components">
+        <h2>Basic Components in JavaScript</h2>
+
+        <div id="variables">
+        <h3>variables</h3>
+        <p>Variables are a very important component to javascript and coding in general as they are data conatiners.
+            There are two variable types you should use, <b>const</b> and <b>let</b>. </p>
+        <ul>
+            <li><b>const</b>- this is a 'constant' variable, after being assigned a variable it cannot be reassigned
+            </li>
+            <li><b>let</b>- this type of variable can be changed throughout the program</li>
+        </ul>
+        <p></p>There is also <b>var</b> but it's not recommended due to causing hard to trace bugs.</p>
+
+        <p>Variables are created with a type, a name, and a value.</p>
+        <p><b>Let</b>(type) <b>variablename</b>(name) = <b>10</b>(value)</p>
+
+        <ul>
+            <li>The name of a variable is VERY case sensitive so make sure it's spelt correctly when you're using it.
+                The name also cannot be the name of a JS keyword and must start with a letter or an <b>underscore
+                    "_"</b>
+            </li>
+        </ul>
+        </div>
+
+        <div id="datatypes">
+        <h3>Datatypes</h3>
+        <p></p>
+        </div>
+    </div>
+
+
+    <script src="scripts/script.js"></script>
 </body>
+
 </html>

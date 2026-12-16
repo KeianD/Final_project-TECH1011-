@@ -76,3 +76,11 @@ div{
     .title{
         background-color:  rgb(45, 126, 189);
     }
+
+    .tag{
+        box-sizing:border-box;
+        width:160px;
+        height:25px;
+        background-color: rgb(50, 255, 190);
+        border:2px solid;
+    }

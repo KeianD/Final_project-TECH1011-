@@ -14,26 +14,27 @@
 </head>
 
 <body>
-
-    <h1>A Summary of the Basics of Websites</h1>
+    <div id="intro">
+    <h1 class="title">A Summary of the Basics of Websites</h1>
     <p>The best way to describe a website is that it's like a body,
         each of the types of code represent very important parts of the body that make it function. Let's start with the
         bones of websites,
         HyperText Markup Language. HyperText Markup Language, or HTML, is the base of every website just like our
         skeleton, without it, the website has no proper structure.
-    <p>
+    </p>
     <div class="tips">
         <h3>small tip</h3>
         <p>You can actually see the HTML of any website by pressing <strong>CTRL + U</strong> or by inspecting the page
             via right click.</p>
     </div>
 
-    <p>now let's get into the kind of code you'll be seeing with HTML. In html each code is surrounded in &lt &gt,
+    <p>now let's get into the kind of code you'll be seeing with HTML. In HTML each code is surrounded in &lt &gt,
         these create tags where depending on the word/letter(s) will run a code.
         Said code is applied to whatever is after &lt &gt, what is important to remember is that each tag also ends with
         &lt/&gt.
         This creates what is called a <strong>Element</strong>.
     </p>
+</div>
 
     <div class="tips">
         <h2>important to know</h2>
@@ -47,7 +48,7 @@
         <p> This element is used to contain the meta data for the website. Not much to say other than what's usually
             contained in the element</p>
 
-        <h3 lass="tag">&lttitle&gt &lt/title&gt</h3>
+        <h3 class="tag">&lttitle&gt &lt/title&gt</h3>
 
         <p>This element is what gives the document a title which can be seen on the tab. This element usually resides
             within the <b>&lthead&gt</b> element</p>
@@ -140,7 +141,7 @@
     </div>
 
     <div id="tables">
-        <h2>tables</h2>
+        <h2 class="title">Tables</h2>
 
         <p>When you want to make a table, you use the <b>&lttable&gt</b> tag. However this doesn't create the entire
             table,
@@ -189,7 +190,7 @@
     </div>
 
     <div id="lists">
-        <h2>lists</h2>
+        <h2 class="title">lists</h2>
 
         <p>when making a list for your website, there are two elements to be used: <b>&ltul&gt</b> and <b>&ltol&gt</b>.
             Within those elements, <b>&ltli&gt</b> creates an entry for the list</p>
@@ -215,7 +216,7 @@
     </div>
 
     <div id="inputs">
-        <h2>input types and forms</h2>
+        <h2 class="title">input types and forms</h2>
 
         <p>When you need a users input for forms or programs within your website, you'll use the <b>&ltinput&gt</b>
             element.
@@ -289,7 +290,8 @@
             <img src="imgs/button-standard.png">
             <button type="button" onclick="alert('Hello World!')">Click me</button>
 
-            <p>This is the standard button, pressing it does nothing unless given via JavaScript</p>
+            <p>This is the standard button, pressing it does nothing unless given via JavaScript. Inside the <b>onclick=""</b> attribute 
+            is a JavaScript, we'll get more indepth in that in the JavaScript section.</p>
 
             <img src="imgs/button-submit.png">
             <button type="submit" value="Submit">Submit</button>
