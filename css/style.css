@@ -84,3 +84,20 @@ div{
         background-color: rgb(50, 255, 190);
         border:2px solid;
     }
+
+    .title{
+        width:150px;
+        height:25px;
+        background-color:rgb(81, 174, 113);
+        border: solid 2px black;
+    }
+
+    #inputtitle{
+        width:250px;
+    }
+    #htmlintro{
+        background-color: rgb(45, 126, 189);
+        color: white;
+        height:35px;
+        width:550px;
+    }

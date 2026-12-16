@@ -15,7 +15,7 @@
 
 <body>
     <div id="introJava">
-        <h1 class="title">A Summary of the Basics of Websites, JavaScript</h1>
+        <h1 >A Summary of the Basics of Websites, JavaScript</h1>
         <p>Now with the skeleton and body are established, now the website needs it's organs.
             Javascript helps give the website functionality and interactivity, it can even edit the html and css of the
             webpage if you choose.</p>
@@ -37,7 +37,7 @@
     <div id="DOM">
         <p id="javaexample1">Don't mind me</p>
 
-        <h2>DOM</h2>
+        <h2 class="title">DOM</h2>
         <p>JavaScript uses DOM(Document Object Model) to read and manipulate the website. A common way to trigger this
             is by
             attaching you're javascript to a button. As you may remember, the standard button element doesn't do
@@ -96,7 +96,7 @@
         <h2>Basic Components in JavaScript</h2>
 
         <div id="variables">
-        <h3>variables</h3>
+        <h3 class="title">variables</h3>
         <p>Variables are a very important component to javascript and coding in general as they are data conatiners.
             There are two variable types you should use, <b>const</b> and <b>let</b>. </p>
         <ul>
@@ -119,11 +119,160 @@
 
         <div id="datatypes">
         <h3>Datatypes</h3>
-        <p></p>
+        <p>There are many different types of data that are stored and proccessed. In JavaScript, they are classified in 3 different groups:
+         <b>primitive</b>, <b>composite</b>, and <b>special</b>
+        </p>
+        <ul>
+            <li><b>primitive</b> - string, number(including infinity and null) and boolean are primary datatypes</li>
+            <li><b>composite</b> - the data types that fall under this catagory are Object, Array, and function</li>
+            <li><b>special</b> - the two data types that fall under this category are Undefined and Null</li>
+        </ul>
+        </div>
+
+        <div id="operations">
+            <h3 class="title">Operaters</h3>
+            <p> Operaters are symbols/keywords that instruct JavaScript to do specific things specifically with datatypes.
+                Below are pretty common operators in JavaScript:
+            </p>
+            <table border="1">
+                <tr>
+                    <th>Operator</th>
+                    <th>Discription</th>
+                </tr>
+                <tr>
+                    <td> + </td>
+                    <td>Addition</td>
+                </tr>
+                <tr>
+                    <td> - </td>
+                    <td>Subtraction</td>
+                </tr>
+                <tr>
+                    <td> * </td>
+                    <td>Multiplication</td>
+                </tr>
+                <tr>
+                    <td> / </td>
+                    <td>Division</td>
+                </tr>
+                <tr>
+                    <td></td>
+                    <td>Modulus(division remainder)</td>
+                </tr>
+                <tr>
+                    <td>++</td>
+                    <td>Increment</td>
+                </tr>
+                <tr>
+                    <td>++</td>
+                    <td>Decrement</td>
+                </tr>
+                <tr>
+                    <td>**</td>
+                    <td>Exponentiation</td>
+                </tr>
+                <tr>
+                    <th colspan="2">comparative operators</th>
+                </tr>
+                <tr>
+                    <td> &lt </td>
+                    <td>less than</td>
+                </tr>
+                <tr>
+                    <td> &gt </td>
+                    <td>greater than</td>
+                </tr>
+                <tr>
+                    <td> &lt= </td>
+                    <td>less than or equal to</td>
+                </tr>
+                <tr>
+                    <td> &gt= </td>
+                    <td>greater than or equal to</td>
+                </tr>
+                <tr>
+                    <td> == </td>
+                    <td> equal to</td>
+                </tr>
+            </table>
+        <p>Operators also have an order of precedence or different level of priorities. Check out this website to see the 
+            <a href="https://www.w3schools.com/js/js_precedence.asp" target="_blank">Order of Precedence</a></p>
+        </div>
+        <div id="events">
+            <h3 class="title">Javascript events</h3>
+            <p>If you remember, the button element usually has the attribute <b>onclick=""</b>, this is actually a javascript event.
+                Events are what give a website it's interactivity. Other than just clicking on a button, Java events can trigger a function
+                just from the mouse hovering over. Essentially these lines of code wait for a specific action before running whatever
+                JavaScript is attached</p>
+            <p>Here are some common JavaScript Events</p>
+            <ul>
+                <li><b>onclick</b>- probably the most common event since it's used mainly for buttons. Although, this event isn't just
+                exclusive to buttons as it can be attached to any element. This event, as the name suggests, activates when the element
+                is clicked.</li>
+
+                <li><b>onchange</b>- this event triggers when the attached element changes. For Example, select a car from the select element:<br>
+                <select id="mySelect" onchange="changeevent()">
+                <option value="Audi">Audi</option>
+                <option value="BMW">BMW</option>
+                <option value="Mercedes">Mercedes</option>
+                <option value="Volvo">Volvo</option>
+                </select>
+                <p id="demo"></p>
+                <img src="">
+                </li>
+                
+                <li><b>onmouseover</b>- this event triggers when the mouse hovers over the element it's assigned to.
+                     Click <a>here</a> for an example</li>
+                     
+                <li><b>onmouseout</b>- this event triggers when the mouse is moved off the element it's assigned to.
+                     Click <a>here</a> for an example</li>
+
+                <li><b>onkeydown</b>- this event triggers when any key is pressed.
+                     Click <a>here</a> for an example</li>
+
+                <li><b>onload</b>- this event triggers when the browser finishes loading.
+                     Click <a>here</a> for an example</li>
+            </ul>
+        </div>
+
+        <div id="conditionals">
+            <h3 class="title">Conditionals</h3>
+            <p>Conditionals are statments that will only run code within the statment if the conditional is met. If the condition isn't met,
+                the code within the statment will not run.</p>
+            <ul>
+                <li><b>if</b>- used if you want a block of code to run <b>if</b> the statement is true</li>
+
+                <li><b>if...else</b>- just like the if statment, but will run a different block of code when
+                     the <b>if</b> statment condition isn't met</li>
+
+                <li><b>else...if</b>- a bit of a combination of the <b>if</b> and <b>else</b> statment, when the if statment condition isn't met 
+                    , the statment will then check to see if the <b>else...if</b> statment condition is true</li>
+
+                <li><b>switch</b>- If you have a long chain of <b>if...else</b> statments, a switch statment is a cleaner alternative.</li>
+            </ul>
+        </div>
+        <div id="functions">
+            <h3 class="title">Functions</h3>
+            <p>Functions are probably the most important thing to know when programing in general. Functions are collections
+                 of statments used to run specific duties. Rather than copying the statments over and over again, functions allow you to only
+                have to call for the function to run the code again.</p><br>
+                <img src="imgs/ElementsByClass-function.png">
+                <p>This is the function for a previous example. If I wanted to reuse this function, all I would have to do 
+                    is put <b>"Javaexample2()"</b> to call the function again.</p>
+        </div>
+        <div id="">
+            <h3></h3>
+            <p></p>
         </div>
     </div>
 
-
+    <h2>And that is the basics of JavaScript, there are way more javascripts to experiment with that you can check out 
+        <a href="https://htmlcheatsheet.com/js/" target="_blank">here</a>
+    </h2>
+    <nav style="background-color: rgb(45, 126, 189); padding: 10px;" align="center">
+        <a id="navlinks" style="margin: 20vw;color: white; font-size: 20px;" href="./index.html">HTML</a>
+        <a id="navlinks" style="margin: 20vw; color: white; font-size: 20px;" href="./css.html">CSS</a>
+    </nav>
     <script src="scripts/script.js"></script>
 </body>
 

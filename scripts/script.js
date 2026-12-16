@@ -11,3 +11,8 @@ const paragraphCollection = document.getElementsByClassName("paragraph");
 
       document.getElementsByClassName("heading")[0].innerHTML = "hello world";//only changes one
     }
+
+function changeevent() {
+  var x = document.getElementById("mySelect").value;
+  document.getElementById("demo").innerHTML = "You selected: " + x;
+}
