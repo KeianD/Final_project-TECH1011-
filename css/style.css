@@ -1,3 +1,78 @@
 div{
-    box-sizing: border-box; 
+    box-sizing: border-box;
+    
 }
+.tips{
+    box-sizing: border-box;
+    background-color: aquamarine;
+    width:450px;
+    height:130px;
+    border: 2px solid;
+    padding: 5px;
+    margin:2px;
+    }
+
+.box{
+    box-sizing: border-box;
+    height:60px;
+    width:60px;
+    margin:5px;
+    padding:2px;
+    background-color: rgb(107, 23, 185);
+    border: 4px rgb(208, 217, 232);
+    color:white;
+}
+
+.sidebyside{
+    display:flex;
+    gap:1px;
+}
+
+#box1{
+    border-style:dotted;
+}
+#box2{
+    border-style:double;
+}
+#box3{
+    border-style:dashed;
+}
+#box4{
+    border-style:groove;
+}
+#box5{
+    border-style:ridge;
+}
+#box6{
+    border-style:inset;
+}
+#box7{
+    border-style:outset;
+}
+
+#tip1{
+    height:180px;
+    }
+
+#example1{
+    box-sizing: border-box;
+    background-color: rgb(127, 195, 255);
+    width:150px;
+    height:130px;
+    border: 2px solid;
+    margin: 0px;
+    padding: 10px;
+    }
+
+#example2{
+    box-sizing: border-box;
+    background-color: rgb(255, 127, 223);
+    width:150px;
+    height:130px;
+    margin: 50px;
+    padding: 0px;
+    }
+
+    .title{
+        background-color:  rgb(45, 126, 189);
+    }

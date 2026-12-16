@@ -1,68 +1,83 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Basics of Websites, HTML</title>
     <link rel="stylesheet" href="css/style.css">
-    <nav  style ="background-color: rgb(45, 126, 189); padding: 2px; margin: 0px"align="center">
+    <nav style="background-color: rgb(45, 126, 189); padding: 2px; margin: 0px" align="center">
         <h2 style="color: white;">Navigation</h2>
-        <a id="navlinks" style="margin-right: 20vw;color: white; font-size: 20px;" href="./css.html">Css</a>
-        <a id ="navlinks" style="margin-left: 20vw; color: white; font-size: 20px;" href="./java.html">java</a>
+        <a id="navlinks" style="margin-right: 20vw;color: white; font-size: 20px;" href="./css.html">CSS</a>
+        <a id="navlinks" style="margin-left: 20vw; color: white; font-size: 20px;" href="./java.html">JavaScript</a>
     </nav>
 </head>
+
 <body>
 
     <h1>A Summary of the Basics of Websites</h1>
-        <p>The best way to describe a website is that it's like a body,
-             each of the types of code represent very important parts of the body that make it function. Let's start with the bones of websites, 
-             HyperText Markup Language. HyperText Markup Language, or HTML, is the base of every website just like our skeleton, without it, the website has no proper structure.<p>
-            <div id="tips">
+    <p>The best way to describe a website is that it's like a body,
+        each of the types of code represent very important parts of the body that make it function. Let's start with the
+        bones of websites,
+        HyperText Markup Language. HyperText Markup Language, or HTML, is the base of every website just like our
+        skeleton, without it, the website has no proper structure.
+    <p>
+    <div class="tips">
         <h3>small tip</h3>
-        <p>You can actually see the HTML of any website by pressing <strong>CTRL + U</strong> or by inspecting the page via right click.</p>
-        </div>
+        <p>You can actually see the HTML of any website by pressing <strong>CTRL + U</strong> or by inspecting the page
+            via right click.</p>
+    </div>
 
-        <p>now let's get into the kind of code you'll be seeing with HTML. In html each code is surrounded in &lt &gt,
-             these create tags where depending on the word/letter(s) will run a code. 
-             Said code is applied to whatever is after &lt &gt, what is important to remember is that each tag also ends with &lt/&gt.
-             This creates what is called a <strong>Element</strong>. 
-             </p>
+    <p>now let's get into the kind of code you'll be seeing with HTML. In html each code is surrounded in &lt &gt,
+        these create tags where depending on the word/letter(s) will run a code.
+        Said code is applied to whatever is after &lt &gt, what is important to remember is that each tag also ends with
+        &lt/&gt.
+        This creates what is called a <strong>Element</strong>.
+    </p>
 
-             <div id="tips">
+    <div class="tips">
         <h2>important to know</h2>
         <p> Something to note for any code language, they are VERY case sensitive so bugs and logic errors
-             can be caused from forgetting to capitilize a single letter in the code</p>
-        </div>
+            can be caused from forgetting to capitilize a single letter in the code</p>
+    </div>
 
-        <div id="basictags">
-        <h3 class="tag">&lthead&gt</h3>
+    <div id="basictags">
+        <h3 class="tag">&lthead&gt &lt/head&gt</h3>
 
-        <p> This element is used to contain the meta data for the website. Not much to say other than what's usually contained in the element</p>
+        <p> This element is used to contain the meta data for the website. Not much to say other than what's usually
+            contained in the element</p>
 
-        <h3 lass="tag">&lttitle&gt</h3>
+        <h3 lass="tag">&lttitle&gt &lt/title&gt</h3>
 
-        <p>This element is what gives the document a title which can be seen on the tab. This element usually resides within the <b>&lthead&gt</b> element</p>
+        <p>This element is what gives the document a title which can be seen on the tab. This element usually resides
+            within the <b>&lthead&gt</b> element</p>
 
-        <h3 class="tag">&ltbody&gt</h3>
+        <h3 class="tag">&ltbody&gt &lt/body&gt</h3>
 
-        <p>This is where nearly every other element resides. Every information you want to display on your website resides within this element</p>
+        <p>This is where nearly every other element resides. Every information you want to display on your website
+            resides within this element</p>
 
-        <h3 class="tag">&ltp&gt</h3>
+        <h3 class="tag">&ltp&gt &lt/p&gt</h3>
 
-        <p>The paragraph element, this where most of your text will reside in, in fact this sentence is in a &ltp&gt element </p>
+        <p>The paragraph element, this where most of your text will reside in, in fact this sentence is in a &ltp&gt
+            element </p>
 
-        <h3 class="tag">&ltspan&gt</h3>
+        <h3 class="tag">&ltspan&gt &lt/span&gt</h3>
 
-        <p>This element doesn't seem to do much, but it's to be used within an element to group a portion of the text to be styled with css or given specific code with javascript.</p>
+        <p>This element doesn't seem to do much, but it's to be used within an element to group a portion of the text to
+            be styled with css or given specific code with javascript.</p>
 
-        <h3 class="tag">&ltb&gt + &lti&gt</h3>
+        <h3 class="tag">&ltb&gt &lt/b&gt + &lti&gt &lt/i&gt</h3>
 
-        <p> These two elements are also used within an element to group text. These elements are used <b>Bold</b> and to <i>Italicize</i> text</p>
+        <p> These two elements are also used within an element to group text. These elements are used <b>Bold</b> and to
+            <i>Italicize</i> text</p>
 
-        <h3 class="tag">&lth1-6&gt</h3>
+        <h3 class="tag">&lth1-6&gt &lt/h1-6&gt</h3>
+        </h3>
 
         <p>The header element, this tag comes in multiple forms from &lth1&gt to &lth6&gt.
-             &lth1&gt is the biggest header, while &lth6&gt is the smallest header. Here are what the header sizes look from h1 to h6:</p>
+            &lth1&gt is the biggest header, while &lth6&gt is the smallest header. Here are what the header sizes look
+            from h1 to h6:</p>
         <h1>h1</h1>
         <h2>h2</h2>
         <h3>h3</h3>
@@ -70,149 +85,230 @@
         <h5>h5</h5>
         <h6>h6</h6>
 
-        <h3 class="tag">&ltdiv&gt</h3>
+        <h3 class="tag">&ltdiv&gt &lt/div&gt</h3>
+        </h3>
 
-        <p>This element isn't visually shown but it's one of the most important elements. 
+        <p>This element isn't visually shown but it's one of the most important elements.
             This element is mainly used to group other elements together for CSS and JavaScript</p>
 
-        <h3 class="tag">&ltimg&gt</h3>
+        <h3 class="tag">&ltimg&gt &lt/img&gt</h3>
 
-        <p>This element is a pretty complicated one compared to the others. This tag simply adds an image to your website but
-             implementing the image into the document is where we have to get into <b>attributes.</b></p>
+        <p>This element is a pretty complicated one compared to the others. This tag simply adds an image to your
+            website but
+            implementing the image into the document is where we have to get into <b>attributes.</b></p>
 
-             <div id="attributes">
-             <p>&ltimg <b>title</b>="not my real dog just a placeholder" <b>src</b>="./img/dogplaceholder.jpg" <b>alt</b>="Dog placeholder" <b>width</b>="600" <b>height</b>="400"&gt &lt/img&gt</p>
-             
-             <p> Attributes are addition information that modify the tag and whatever is within the element,
-                 most change the appearance while attributes like <b>"id="""</b> and <b>"class = """</b> are used mainly for CSS and JavaScript.
-                 In the case of the <b>&ltimg&gt</b> tag, the <b>src=""</b> attribute is what displays the image. In order to display an image, 
-                 you must first download an image and then within the <b>src=""</b> attribute, you must reference the image by what name you've set it as.
+        <div id="attributes">
+            <p>&ltimg <b>title</b>="not my real dog just a placeholder" <b>src</b>="./img/dogplaceholder.jpg"
+                <b>alt</b>="Dog placeholder" <b>width</b>="600" <b>height</b>="400"&gt &lt/img&gt</p>
+
+            <p> Attributes are addition information that modify the tag and whatever is within the element,
+                most change the appearance while attributes like <b>"id="""</b> and <b>"class = """</b> are used mainly
+                for CSS and JavaScript.
+                In the case of the <b>&ltimg&gt</b> tag, the <b>src=""</b> attribute is what displays the image. In
+                order to display an image,
+                you must first download an image and then within the <b>src=""</b> attribute, you must reference the
+                image by what name you've set it as.
                 If you put the img in say a folder called "img" then you must format it like this:
-                <br><br> <b>src="img/placeholder.jpg</b></p>
-            
-                 <div id="tips">
-             <h3>small tip</h3>
-            <p>If you are making a website, make sure it is all within one folder. 
-                That way you can name your documents and folders the same name across different folders without accidentally linking a different one.</p>
-            </div>
-        <h3 class="tag">&lthr&gt</h3>
+                <br><br> <b>src="img/placeholder.jpg</b>
+            </p>
 
-        <p>This element simply puts a horizontal line accross the website. This element also requires heavy attribute usage, mainly <b>"width="</b> and <b>"size="</b></p>
-        <p>Other attributes include:</p>
-        <ul>
-           <li><b>noshade</b> - no shading, just a solid line</li>
-           <li><b>align="left/center/right"</b> - aligns the line to the left, center, or right of the page</li>
-        </ul>
-
-        <h3 class="tag">&lta&gt</h3>
-        <p>This element is how you implement links to other websites into your website, the attribute "href=" is basically required in order to do so, however if you're making a link that brings the user to another page within your website, you would use <b>src=""</b>.
-            The attribute <b>"target="</b> is also pretty signifcant, target let's you decide if you want the link to replace the current tab with the website it leads to or make a new  tab for the website.
-        <b>"target="_blank""</b> creates a new tab and <b>"target="_self""</b> is the default and changes the current tab to which ever website is attached</p>
+            <div class="tips">
+                <h3>small tip</h3>
+                <p>If you are making a website, make sure it is all within one folder.
+                    That way you can name your documents and folders the same name across different folders without
+                    accidentally linking a different one.</p>
             </div>
+            <h3 class="tag">&lthr&gt</h3>
+
+            <p>This element simply puts a horizontal line accross the website. This element also requires heavy
+                attribute usage, mainly <b>"width="</b> and <b>"size="</b></p>
+            <p>Other attributes include:</p>
+            <ul>
+                <li><b>noshade</b> - no shading, just a solid line</li>
+                <li><b>align="left/center/right"</b> - aligns the line to the left, center, or right of the page</li>
+            </ul>
+
+            <h3 class="tag">&lta&gt &lt/a&gt</h3>
+            <p>This element is how you implement links to other websites into your website, the attribute "href=" is
+                required in order to do so.
+                The attribute <b>"target="</b> is also pretty signifcant, target let's you decide if you want the link
+                to replace the current tab with the website it leads to or make a new tab for the website.
+                <b>"target="_blank""</b> creates a new tab and <b>"target="_self""</b> is the default and changes the
+                current tab to which ever website is attached
+            </p>
         </div>
+    </div>
 
-        <div id="tables">
-            <h2>tables</h2>
+    <div id="tables">
+        <h2>tables</h2>
 
-        <p>When you want to make a table, you use the <b>&lttable&gt</b> tag. However this doesn't create the entire table, 
-            the table element requires other elements that help format the table. To establish a row, you will need to put <b>&lttr&gt</b> within the table element.
-            after establishing your row, now you need to establish your sections/columns. Within the &lttr&gt element to create a section, 
-            there are two different elements each with different purposes. <b>&ltth&gt</b> is mainly for titling columns, 
-            this tag automatically bolds text within,<b>&lttd&gt</b> just creates the section without changing the text.</p>
+        <p>When you want to make a table, you use the <b>&lttable&gt</b> tag. However this doesn't create the entire
+            table,
+            the table element requires other elements that help format the table. To establish a row, you will need to
+            put <b>&lttr&gt</b> within the table element.
+            after establishing your row, now you need to establish your sections/columns. Within the &lttr&gt element to
+            create a section,
+            there are two different elements each with different purposes. <b>&ltth&gt</b> is mainly for titling
+            columns,
+            this tag automatically bolds text within,<b>&lttd&gt</b> just creates the section without changing the text.
+        </p>
 
+        <div class="tips">
             <h3>important tip</h3>
-        <p>make sure to use the <strong>border="1"</strong> attribute to have borders for your table </p>
+            <p>make sure to use the <strong>border="1"</strong> attribute to have borders for your table </p>
+        </div>
+        <br>
 
-        <img src="imgs/table-code.png" width="200px"><img src="imgs/table-code-results.png"></img></img>
+        <img src="imgs/table-code.png" width="200px"><img src="imgs/table-code-results.png"></img>
 
-            <p>Sometimes you may want to make some sections bigger or longer, you would use the attributes <b>colspan=""</b> and <b>colspan=""</b></p>
-        
-            <img src="imgs/table-code-attributes.png" width="250px">
-            <table border="1">
-                <tr>
-                    <th colspan="2">column span 2</th>
-                    <th>column span 1</th> 
-                </tr>
-                <tr >
-                    <td rowspan="2">row 1+2, column 1</td>
-                    <td>row 1, column 2</td>
-                    <td>row 1, column 3</td>
-                </tr>
-                <tr>
-                    <td>row 2, column 2</td>
-                    <td>row 2, column 3</td>
-                </tr>
+        <p>Sometimes you may want to make some sections bigger or longer, you would use the attributes <b>colspan=""</b>
+            and <b>colspan=""</b></p>
+        <div class="sidebyside">
+        <img src="imgs/table-code-attributes.png" width="250px">
+        <table border="1">
+            <tr>
+                <th colspan="2">column span 2</th>
+                <th>column span 1</th>
+            </tr>
+            <tr>
+                <td rowspan="2">row 1+2, column 1</td>
+                <td>row 1, column 2</td>
+                <td>row 1, column 3</td>
+            </tr>
+            <tr>
+                <td>row 2, column 2</td>
+                <td>row 2, column 3</td>
+            </tr>
             </img>
-            </table>
-            <h3>important tip</h3>
-        <p>when using rowspan="", make sure to reduce the amount of secions in other rows to compensate else the table will look off.</p>
-
+        </table>
         </div>
 
-        <div id="lists">
-            <h2>lists</h2>
+        <p>when using rowspan="", make sure to reduce the amount of secions in other rows to compensate else the table
+            will look off.</p>
 
-        <p>when making a list for your website, there are two elements to be used: <b>&ltul&gt</b> and <b>&ltol&gt</b>. 
+    </div>
+
+    <div id="lists">
+        <h2>lists</h2>
+
+        <p>when making a list for your website, there are two elements to be used: <b>&ltul&gt</b> and <b>&ltol&gt</b>.
             Within those elements, <b>&ltli&gt</b> creates an entry for the list</p>
         <p>below uses the <b>&ltul&gt</b> element or the Unordered List element</p>
-            <ul>
-                <li>object a</li>
-                <li>object b</li>
-                <li>object c</li> 
-            </ul>
-        <p>below uses the <b>&ltol&gt</b> element or the Ordered List element</p>
-            <ol>
-                <li>object 1</li>
-                <li>object 2</li>
-                <li>object 3</li>
-            </ol>
+        <div class="sidebyside">
+        <img src="imgs/unordered-list.png">
+        <ul>
+            <li>object a</li>
+            <li>object b</li>
+            <li>object c</li>
+        </ul>
+    </div>
+
+    <p>below uses the <b>&ltol&gt</b> element or the Ordered List element</p>
+    <div class="sidebyside">
+        <img src="imgs/ordered-list.png">
+        <ol>
+            <li>object 1</li>
+            <li>object 2</li>
+            <li>object 3</li>
+        </ol>
+    </div>
+    </div>
+
+    <div id="inputs">
+        <h2>input types and forms</h2>
+
+        <p>When you need a users input for forms or programs within your website, you'll use the <b>&ltinput&gt</b>
+            element.
+            This element also requires the <b>type=""</b> attribute to decide which input you need from the user.
+            Also, when you want to name the input, you will need the <b>&ltlabel for=""&gt</b> element and attribute,
+            the for="" attribute will need the id of the input to attach itself.</p>
+        <div id="aboutIDS">
+            <p>To assign really anything an ID, you will need to use the <b>id=""</b> attribute. This attribute is
+                REALLY important when
+                implementing CSS and JavaScript and you'll see why when you check out CSS and Javascript</p>
         </div>
+        <form>
 
-        <div id="inputs">
-            <h2>input types and forms</h2>
+            <p>below is <b>input type="text"</b>, this is used to collect text and numbers via keyboard input
+            </p>
 
-            <p>When you need a users input for forms or programs within your website, you'll use the <b>&ltinput&gt</b> element.
-             This element also requires the <b>type=""</b> attribute to decide which input you need from the user.
-            Also, when you want to name the input, you will need the <b>&ltlabel for=""&gt</b> element and attribute, 
-            the for="" attribute will need the id of the input to attach itself however.</p>
-            <div id="aboutIDS">
-                <p>To assign really anything an ID, you will need to use the <b>id=""</b> attribute. This attribute is REALLY important when 
-                implementing CSS and JavaScript and you'll see why when you check out the CSS page and Javascript page</p>
-            </div>
-            <form>
-
+            <img src="imgs/input-text.png"><br>
                 <label for="text">text</label>
                 <input type="text" id="text"><br>
-                <label for="password">password</label>
-                <input type="password" id="password"><br>
 
-                <label for="1">1</label>
-                <input type="radio" name="1" id="1">
-                <label for="2">2</label>
-                <input type="radio" name="2" id="2">
+            <p>and this is <b>input type="password"</b>, while it acts the same as type="text", because it's mainly for
+                passwords,
+                every input is covered whilst still maintain the value of each input</p>
 
-                <input type="checkbox" name="fruits" id="apple">
-                <label for="apple">Apple</label>
-                <input type="checkbox" name="fruits" id="orange">
-                <label for="orange">Orange</label>
-                <input type="checkbox" name="fruits" id="banana">
-                <label for="banana">Banana</label>
+            <img src="imgs/input-password.png"><br>
+            <label for="password">password</label>
+            <input type="password" id="password"><br>
 
-                <label for="fileInput">Upload File:</label>
-                <input type="file" name="uploadFile" id="fileInput">
+            <p>These are <b>input type="radio"</b>, these make the user choose only one of the choices listed. However
+                this type needs the attribute
+                <b>name=""</b>, each radio in a group must have a matching name else the browser treats them as being in
+                different lists.
+            </p>
 
-                <label for="multilineComment">Please add multi-line comments:</label>
-                <br>
-                <textarea name="message" id="multilineComment" rows="7" cols="40">
+            <img src="imgs/input-radio.png"><br>
+            <label for="1">1</label>
+            <input type="radio" name="#" id="1">
+            <label for="2">2</label>
+            <input type="radio" name="#" id="2">
+
+            <p>These are input <b>type="checkbox"</b>, these allow the user to select multiple in the choices listed.
+                Just like type="radio", this element needs <b>name=""</b> to group them together</p>
+
+            <img src="imgs/input-checkbox.png"><br>
+            <input type="checkbox" name="fruits" id="apple">
+            <label for="apple">Apple</label>
+            <input type="checkbox" name="fruits" id="orange">
+            <label for="orange">Orange</label>
+            <input type="checkbox" name="fruits" id="banana">
+            <label for="banana">Banana</label>
+
+            <p>This is <b>input type="file"</b>, this allows the user to submit files into the website(don't actually
+                submit a file please)</p>
+
+            <img src="imgs/input-file.png"><br>
+            <label for="fileInput">Upload File:</label>
+            <input type="file" name="uploadFile" id="fileInput">
+
+            <p> This is <b>&lttextare&gt</b>, this element allows users to enter many lines of texts. Using attributes
+                <b>rows=""</b> and <b>cols=""</b> let's you set the height and width of the display for the text area.</p>
+
+            <img src="imgs/input-multicomment.png"><br>
+            <label for="multilineComment">Please add multi-line comments:</label>
+            <br>
+            <textarea name="message" id="multilineComment" rows="7" cols="40">
                 </textarea>
 
-                <button type="button" onclick="alert('Hello World!')">Click me</button>
-                
-            </form>
-        </div>
-        <script src="scripts/script.js"></script>
+            <p>This is <b>&ltbutton&gt</b>, you'll probably be using this element a lot when working with JavaScript. As
+                the name suggest, it makes a button for your website . There are 3 types of buttons:</p>
+            
+            <img src="imgs/button-standard.png">
+            <button type="button" onclick="alert('Hello World!')">Click me</button>
 
-        <p>That covers some of the basics in html, there are plenty of other elements to experiment with in this <br><a href="https://htmlcheatsheet.com/" target="_blank">HTML cheat sheet</a></p>
-        <p>On the next page, we will discuss </p>
+            <p>This is the standard button, pressing it does nothing unless given via JavaScript</p>
+
+            <img src="imgs/button-submit.png">
+            <button type="submit" value="Submit">Submit</button>
+
+            <p>This is a submit button, it sends form data to a server</p>
+
+            <img src="imgs/button-reset.png">
+            <button type="reset" value="reset">reset</button>
+
+            <p>This is a reset button, as the name suggest, it resets the values and inputs in the form</p>
+
+        </form>
+
+    </div>
+
+    <p>That covers some of the basics in html, there are plenty of other elements to experiment with in this <br><a
+            href="https://htmlcheatsheet.com/" target="_blank">HTML cheat sheet</a></p>
+    <h2>After experimenting with HTML elements, now we will move on to <a href="./css.html">CSS</a></h2>
+    <script src="scripts/script.js"></script>
 </body>
+
 </html>

@@ -1,35 +1,255 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="css/style.css">
     <title>Basics of Websites, CSS</title>
-    <nav  style ="background-color: rgb(45, 126, 189); padding: 20px;"align="center">
-        <a id="navlinks" style="margin: 20vw;color: white;" href="./index.html">HTML</a>
-        <a id ="navlinks" style="margin: 20vw; color: white;" href="./java.html">java</a>
+    <nav style="background-color: rgb(45, 126, 189); padding: 2px;" align="center">
+        <h2 style="color: white;">Navigation</h2>
+        <a id="navlinks" style="margin: 20vw;color: white; font-size: 20px;" href="./index.html">HTML</a>
+        <a id="navlinks" style="margin: 20vw; color: white; font-size: 20px;" href="./java.html">JavaScript</a>
     </nav>
     <style></style>
 </head>
-<body>
-    <h1>A Summary of the Basics of Websites, CSS</h1>
-    <p>If HTML is the skeleton of the website, then CSS is the flesh and skin of the website. CSS, or Cascading Style Sheet is what gives websites
-        their designs. Without it, website would look like this:</p>
-    <img src="">
-    <h3>How do you implement CSS?</h3>
-    <p>There are 3 ways to implement CSS into your website. These 3 ways are Inline, Internal, and External</p>
-    <ul>
-        <li><b>Inline</b> - CSS is applied within a single element using the attribute <b>style=""</b></li>
-        <li><b>Internal</b> - CSS is applied by using the <b>&ltstyle&gt</b><b>&lt/style&gt</b> 
-            element within the <b>&lthead&gt</b><b>&lt/head&gt</b>.Unlike inline, this can apply to the entire page</li>
-        <li><b>External</b> - CSS is applied by linking a seperate .css file using the <b>&ltlink&gt</b> element. This method of 
-        implementation can apply to multiple html files</li>
-    </ul>
-    <div id="tips">
-        <h3>small tip</h3>
-        <p>Browsers will prioritize Inline first and Internal or Exteranl last depending on which one is comes first in the <b>&lthead&gt</b><b>&lt/head&gt</b> element</p>
-    </div>
 
-    
+<body>
+    <div id="introcss">
+        <h1>A Summary of the Basics of Websites, CSS</h1>
+        <p>If HTML is the skeleton of the website, then CSS is the flesh and skin of the website. CSS, or Cascading
+            Style Sheet is what gives websites
+            their designs. Without it, website would look like this:</p>
+        <img src="">
+        <h3>How do you implement CSS?</h3>
+        <p>There are 3 ways to implement CSS into your website. These 3 ways are Inline, Internal, and External</p>
+        <ul>
+            <li><b>Inline</b> - CSS is applied within a single element using the attribute <b>style=""</b></li>
+            <li><b>Internal</b> - CSS is applied by using the <b>&ltstyle&gt</b><b>&lt/style&gt</b>
+                element within the <b>&lthead&gt</b><b>&lt/head&gt</b>.Unlike inline, this can apply to the entire page
+            </li>
+            <li><b>External</b> - CSS is applied by linking a seperate .css file using the <b>&ltlink&gt</b> element.
+                This method of
+                implementation can apply to multiple html files</li>
+        </ul>
+        <div id="tips">
+            <h3>small tip</h3>
+            <p>Browsers will prioritize Inline first and Internal or Exteranl last depending on which one is comes first
+                in the <b>&lthead&gt</b><b>&lt/head&gt</b> element</p>
+        </div>
+
+        <div id="CSSsyntax">
+            <h2>Implementation</h2>
+
+            <p> When implementing CSS via interal or external, first you must target an element by matching the name of
+                the element,
+                Use a # followed by id name to target said ID, or use a . followed by class name to target all elements
+                under a class
+            <p>
+
+                <img src="imgs/selector.png">
+
+            <p> you can also target multiple elements, ids, and/or class by using a , right before the next target</p>
+
+            <img src="imgs/target-multiple.png">
+
+            <p>After creating a target, in between the brackets {} is where you'll put you're properties and styles, the
+                property and value formated like this:<br>
+
+                <b>[property] : [Value] ; </b>
+            </p>
+
+            <img src="imgs/style.png">
+
+            <p>and that's how you implement CSS via internal or external, just make sure that you always end each style
+                with <b>;</b></p>
+            <div>
+
+                <div id="styles">
+                    <div id="color">
+                        <h1>colors</h1>
+                        <p>There are multiple ways to add color to your website from the text to the background of the
+                            website. </p>
+                        <p>Starting with color implementation, there are 4 ways to implement color:</p>
+                        <ul>
+                            <li>Named</li>
+                            <li>Hexadecimal</li>
+                            <li>RGB</li>
+                            <li>HSL</li>
+                        </ul>
+
+                        <h2>Named</h2>
+                        <p>Named just has you naming the color you want the element/section to be</p>
+                        <img src="imgs/color(named).png">
+
+                        <p style="color:blue"> This should be blue</p>
+
+                        <h2>Hexadecimal</h2>
+                        <p>Hexadecimal is a base 16 number system used in coding(0,1,2,3,4,5,6,7,8,9,a,b,c,d,e,f). To
+                            implement using hexadecimals,
+                            it must be formatted like this:
+                        </p>
+                        <h3><b>#rrggbb</b></h3>
+                        <ul>
+                            <li>rr-red</li>
+                            <li>gg-green</li>
+                            <li>bb-blue</li>
+                        </ul>
+                        <img src="imgs/color(hexadecimal).png">
+
+                        <p style="color: #47a845"> This is #47a845</p>
+
+                        <h2>RGB</h2>
+                        <p>RGB(red,green,blue) has each section have a value from 0-255, for example the color red will
+                            be implemented like 255, 0, 0. There is also
+                            a forth section for transparency. This section only has a value from 0-1 as it uses
+                            decimals.
+                        </p>
+                        <img src="">
+
+                        <p style="color:rgba(149, 13, 13, 0.4)">This is rgba(a stands for alpha)(143, 13, 13, 0.4)</p>
+
+                        <h2>HSL</h2>
+                        <p>HSL(hue, saturation, light)</p>
+                        <ul>
+                            <li><b>Hue</b>- ranges from 0-359 as it choose a color from the color wheel</li>
+                            <li><b>Saturation</b>- used to select how intense the color is, ranges from 0% - 100%</li>
+                            <li><b>Light</b>- dictates how much light is given to the color(basically how light the
+                                color is like light blue),
+                                ranges from 0% - 100%</li>
+                            <li><b>Opacity</b>- just like in rgb, there is a 4th section for transparency. Still ranges
+                                from 0-1 </li>
+                        </ul>
+                        <img src="">
+
+                        <p style="color: hsl(115, 82%, 64%)"> This is hsl(115, 82%, 64%) </p>
+
+                        <h2>background color</h2>
+                        <p>As you've noticed, using the color style only colors the text. So how do you color the area
+                            around the text?
+                            Simple, the background-color style </p>
+                        <img src="imgs/background-color.png">
+                        <div style=" background-color: aqua;">
+                            <p>The background is aqua</p>
+                        </div>
+                    </div>
+                    <div>
+                    <h2>Box models</h2>
+                    <p>Every time you make an element, you create a virtual rectangle that contains what ever you put in
+                        that element.
+                        Below is the CSS Box Model, this model represents how much spac each element will take up in a
+                        web page.</p>
+
+                    <img src="imgs/Box-Model.png">
+
+                    <p><b>margin</b>, <b>border</b>, and <b>padding</b> are also properties that impact the space an
+                        element will take. </p>
+                    <ul>
+                        <li><b>margin</b> - this affects the space outside of the element, think of it creating an outer
+                            barrier</li>
+                        <li><b>border</b> - this affects the space between margin and padding, however you won't see the
+                            border unless you enter the "solid" value followed by a value</li>
+                        <li><b>padding</b> - this affects the space within the element, this prevents text from touching
+                            the border</li>
+                    </ul>
+                    <p>Three properties that aren't shown are <b>width</b>, <b>height</b>, and <b>box-sizing: border
+                            box;</b>. Without these properties,
+                        elements will span the entire width of website and will only be as tall as how many lines of
+                        text are needed. box-sizing just adds
+                        the border and padding in an element's total width and height</p>
+
+                    <p>Here's an example of how each is utilized, each box is width:150px and height:130px;</p>
+
+                    <div id="example1">
+                        <p>margin:0;
+                            <br>border:2px solid;
+                            <br>padding;10px;
+                        </p>
+                    </div>
+
+                    <div id="example2">
+                        <p>margin:50px;
+                            <br>no border
+                            <br>padding;0px;
+                        </p>
+                    </div>
+
+                    <div class="tips">
+                        <h3>small tip</h3>
+                        <p> You can change the color of borders by simply putting the color you want in the border value
+                        </p>
+                    </div>
+
+                    <div class="tips" id="tip1">
+                        <h2>important tip</h2>
+                        <p> Sometimes you just want to add padding or a margin in one or two directions. In order to do
+                            so, just add
+                            <b>"-(left, right, top, bottom)"</b> to margin or padding. You can also do the same with
+                            border if you only want 1 or a few sides to have a border
+                        </p>
+                    </div>
+                    
+
+                    <h3>Borders in More Depth</h3>
+                    <p>Borders have multiple styles that can help spruce up your website. You can either use
+                        <b>border-style</b> or <b> border: (width) [style]</b></p>
+                    <p>You've seen boxes without a border and border:solid, here's the other styles:</p>
+                    <div class="sidebyside">
+                        <div class="box" id="box1">
+                            <p>dotted</p>
+                        </div>
+                        <div class="box" id="box2">
+                            <p>double</p>
+                        </div>
+                        <div class="box" id="box3">
+                            <p>dashed</p>
+                        </div>
+                        <div class="box" id="box4">
+                            <p>groove</p>
+                        </div>
+                        <div class="box" id="box5">
+                            <p>ridge</p>
+                        </div>
+                        <div class="box" id="box6">
+                            <p>inset</p>
+                        </div>
+                        <div class="box" id="box7">
+                            <p>outset</p>
+                        </div>
+                    </div>
+
+                    <div>
+                    <h2>CSS variables</h2>
+                    <p>There are times when you need that specific color, measure, etc that's in one section of your webpage and you may not want to have to manually
+                        re-type it. thankfully you can make variables within CSS. To make a global variable(one that can be used across the page),
+                         first you gotta make a CSS using <b>:root</b>. Then when making you want to make your variable, you must format it like this:
+                    </p>
+                    <p><b>--[variable name]:[value];</b></p>
+
+                    
+                    <img src="imgs/variable.png" width="200px">
+                    <img src="imgs/variable-result.png">
+                    </div>
+                    </div>
+
+                    <div id="display">
+                        <h2></h2>
+                        <p></p>
+                    </div>
+
+                    <div id="position">
+                        <h2>Positions</h2>
+                        <p></p>
+                    </div>
+
+                    <div id= "font">
+                        <h2>Fonts</h2>
+                        <p></p>
+                    </div>
+
+                </div>
+                <h2>Now we will move on to the last part of the basics in web development, <a
+                        href="./java.html">Java</a></h2>
 </body>
+
 </html>
