@@ -88,7 +88,7 @@ div{
     .title{
         width:150px;
         height:25px;
-        background-color:rgb(81, 174, 113);
+        background-color:rgb(119, 196, 146);
         border: solid 2px black;
     }
 
@@ -100,4 +100,9 @@ div{
         color: white;
         height:35px;
         width:550px;
+    }
+
+    #position{
+       
+        right:50px;
     }
